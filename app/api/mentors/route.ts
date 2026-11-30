@@ -19,7 +19,7 @@ export async function GET() {
       }
     })
 
-    const formattedMentors = mentors.map(mentor => ({
+    const formattedMentors = mentors.map((mentor: any) => ({
       id: mentor.id,
       name: mentor.user.name,
       department: mentor.department,
