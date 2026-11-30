@@ -86,6 +86,21 @@ export default function Home() {
           </div>
         </div>
 
+        <div className="mt-12 flex flex-wrap justify-center gap-4">
+  <Link
+    href="/faq"
+    className="bg-white border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-50 transition-colors"
+  >
+    Frequently Asked Questions
+  </Link>
+
+  <Link
+    href="/application-guide"
+    className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors"
+  >
+    Application Status Guide
+  </Link>
+</div>
         <div className="mt-16 text-center">
           <h3 className="text-2xl font-bold text-gray-900 mb-4">Features</h3>
           <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
