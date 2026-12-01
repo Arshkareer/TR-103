@@ -127,8 +127,10 @@ export default function StudentDashboardClient({ session, student }: { session: 
               </div>
             </Link>
 
-            <button className="p-4 border-2 border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors text-left">
-              <div className="flex items-center">
+<Link
+  href="/student/applications"
+  className="p-4 border-2 border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors text-left block"
+>              <div className="flex items-center">
                 <svg className="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                 </svg>
@@ -137,7 +139,7 @@ export default function StudentDashboardClient({ session, student }: { session: 
                   <p className="text-sm">Track your submissions</p>
                 </div>
               </div>
-            </button>
+            </Link>
           </div>
         </div>
 
@@ -170,9 +172,12 @@ export default function StudentDashboardClient({ session, student }: { session: 
                       </td>
                       <td className="py-3 px-4 font-semibold">{app.totalMarks}/100</td>
                       <td className="py-3 px-4">
-                        <button className="text-blue-600 hover:text-blue-800 text-sm font-medium">
-                          View Details
-                        </button>
+                      <Link
+  href={`/student/application/${app.id}`}
+  className="text-blue-600 hover:text-blue-800 text-sm font-medium"
+>
+  View Details
+</Link>
                       </td>
                     </tr>
                   ))}
